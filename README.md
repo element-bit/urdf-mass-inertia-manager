@@ -4,6 +4,10 @@ Inspect, correct and export the mass, center of mass and inertia of the links in
 
 ![The app showing the example arm](docs/screenshot.png)
 
+<video src="https://github.com/element-bit/urdf-mass-inertia-manager/raw/refs/heads/main/urdf_manager.mp4" controls muted loop playsinline>
+  Your browser does not support the video tag.
+</video>
+
 ## Features
 
 - Browse to a robot folder; URDF and mesh files are found automatically
