@@ -1,0 +1,54 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "urdf-mass-inertia-manager"
+version = "1.0.0"
+description = "URDF Mass and Inertia Manager with AI Material Research Agent"
+readme = "README.md"
+requires-python = ">=3.11"
+license = {text = "MIT"}
+authors = [
+    {name = "URDF MIM Team"}
+]
+keywords = ["urdf", "robotics", "inertia", "mass", "ros", "simulation"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Science/Research",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: Scientific/Engineering :: Robotics",
+]
+dependencies = [
+    "numpy>=1.24",
+    "scipy>=1.10",
+    "trimesh>=4.0",
+    "yourdfpy>=0.0.50",
+    "typer>=0.9",
+    "rich>=13.0",
+    "lxml>=4.9",
+    "pydantic>=2.0",
+    "httpx>=0.25",
+    "streamlit>=1.50",
+    "pandas>=2.0",
+    "plotly>=5.0",
+]
+
+[project.optional-dependencies]
+ai = ["openai>=1.0"]
+dev = ["pytest>=7.0", "pytest-cov", "ruff"]
+gui = ["streamlit>=1.50", "pandas>=2.0"]
+
+[project.scripts]
+urdf-mim = "urdf_mim.main:app"
+urdf-mim-gui = "urdf_mim.ui.launch:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+"urdf_mim" = ["../data/materials/*.json"]

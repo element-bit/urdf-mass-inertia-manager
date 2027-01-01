@@ -1,0 +1,726 @@
+[
+  {
+    "id": "aluminum_6061",
+    "name": "Aluminum 6061-T6",
+    "category": "metal",
+    "density_kg_m3": 2700,
+    "typical_fill_range": [
+      1.0,
+      1.0
+    ],
+    "youngs_modulus_gpa": 68.9,
+    "notes": "Most common structural aluminum alloy for robot links and frames.",
+    "processes": [
+      "machining",
+      "extrusion",
+      "welding"
+    ],
+    "sources": [
+      "ASM Handbook",
+      "MatWeb"
+    ]
+  },
+  {
+    "id": "aluminum_7075",
+    "name": "Aluminum 7075-T6",
+    "category": "metal",
+    "density_kg_m3": 2810,
+    "typical_fill_range": [
+      1.0,
+      1.0
+    ],
+    "youngs_modulus_gpa": 71.7,
+    "notes": "Higher strength aluminum, used for high-stress links.",
+    "processes": [
+      "machining"
+    ],
+    "sources": [
+      "ASM Handbook"
+    ]
+  },
+  {
+    "id": "steel_mild",
+    "name": "Mild Steel",
+    "category": "metal",
+    "density_kg_m3": 7850,
+    "typical_fill_range": [
+      1.0,
+      1.0
+    ],
+    "youngs_modulus_gpa": 200,
+    "notes": "Standard structural steel.",
+    "processes": [
+      "machining",
+      "welding"
+    ],
+    "sources": [
+      "Engineering Toolbox"
+    ]
+  },
+  {
+    "id": "stainless_304",
+    "name": "Stainless Steel 304",
+    "category": "metal",
+    "density_kg_m3": 8000,
+    "typical_fill_range": [
+      1.0,
+      1.0
+    ],
+    "youngs_modulus_gpa": 193,
+    "notes": "Corrosion resistant, heavier than aluminum.",
+    "processes": [
+      "machining"
+    ],
+    "sources": [
+      "MatWeb"
+    ]
+  },
+  {
+    "id": "titanium_6al4v",
+    "name": "Titanium Ti-6Al-4V",
+    "category": "metal",
+    "density_kg_m3": 4430,
+    "typical_fill_range": [
+      1.0,
+      1.0
+    ],
+    "youngs_modulus_gpa": 113.8,
+    "notes": "High strength-to-weight, expensive.",
+    "processes": [
+      "machining",
+      "additive"
+    ],
+    "sources": [
+      "ASM"
+    ]
+  },
+  {
+    "id": "pla",
+    "name": "PLA (3D printed)",
+    "category": "plastic",
+    "density_kg_m3": 1240,
+    "typical_fill_range": [
+      0.15,
+      1.0
+    ],
+    "youngs_modulus_gpa": 3.5,
+    "notes": "Common desktop 3D printing filament. Density scales with infill.",
+    "processes": [
+      "fdm",
+      "3d_printing"
+    ],
+    "sources": [
+      "Manufacturer data"
+    ]
+  },
+  {
+    "id": "petg",
+    "name": "PETG (3D printed)",
+    "category": "plastic",
+    "density_kg_m3": 1270,
+    "typical_fill_range": [
+      0.15,
+      1.0
+    ],
+    "youngs_modulus_gpa": 2.2,
+    "notes": "Tougher than PLA, good for functional parts. Density scales with infill.",
+    "processes": [
+      "fdm",
+      "3d_printing"
+    ],
+    "sources": [
+      "Manufacturer data"
+    ]
+  },
+  {
+    "id": "abs",
+    "name": "ABS (3D printed)",
+    "category": "plastic",
+    "density_kg_m3": 1040,
+    "typical_fill_range": [
+      0.15,
+      1.0
+    ],
+    "youngs_modulus_gpa": 2.3,
+    "notes": "Common engineering plastic for 3D printing.",
+    "processes": [
+      "fdm",
+      "3d_printing"
+    ],
+    "sources": [
+      "Manufacturer data"
+    ]
+  },
+  {
+    "id": "nylon",
+    "name": "Nylon (PA12 / PA6)",
+    "category": "plastic",
+    "density_kg_m3": 1140,
+    "typical_fill_range": [
+      0.2,
+      1.0
+    ],
+    "youngs_modulus_gpa": 2.5,
+    "notes": "Tough, good fatigue resistance. Used in SLS and FDM.",
+    "processes": [
+      "sls",
+      "fdm"
+    ],
+    "sources": [
+      "Manufacturer data"
+    ]
+  },
+  {
+    "id": "carbon_fiber_epoxy",
+    "name": "Carbon Fiber / Epoxy Composite",
+    "category": "composite",
+    "density_kg_m3": 1550,
+    "typical_fill_range": [
+      0.9,
+      1.0
+    ],
+    "youngs_modulus_gpa": 70,
+    "notes": "High stiffness-to-weight. Density varies with fiber volume fraction.",
+    "processes": [
+      "layup",
+      "pultrusion",
+      "filament_winding"
+    ],
+    "sources": [
+      "Composite materials handbooks"
+    ]
+  },
+  {
+    "id": "glass_fiber_epoxy",
+    "name": "Glass Fiber / Epoxy",
+    "category": "composite",
+    "density_kg_m3": 1850,
+    "typical_fill_range": [
+      0.9,
+      1.0
+    ],
+    "youngs_modulus_gpa": 25,
+    "notes": "Lower cost composite alternative to carbon fiber.",
+    "processes": [
+      "layup"
+    ],
+    "sources": [
+      "Composite handbooks"
+    ]
+  },
+  {
+    "id": "delrin",
+    "name": "Acetal (Delrin / POM)",
+    "category": "plastic",
+    "density_kg_m3": 1410,
+    "typical_fill_range": [
+      1.0,
+      1.0
+    ],
+    "youngs_modulus_gpa": 3.1,
+    "notes": "Excellent machinability and low friction. Common for gears and bushings.",
+    "processes": [
+      "machining"
+    ],
+    "sources": [
+      "DuPont data"
+    ]
+  },
+  {
+    "id": "polycarbonate",
+    "name": "Polycarbonate (PC)",
+    "category": "plastic",
+    "density_kg_m3": 1200,
+    "typical_fill_range": [
+      1.0,
+      1.0
+    ],
+    "youngs_modulus_gpa": 2.3,
+    "notes": "Tough, transparent engineering plastic.",
+    "processes": [
+      "machining",
+      "injection"
+    ],
+    "sources": [
+      "MatWeb"
+    ]
+  },
+  {
+    "id": "balsa",
+    "name": "Balsa Wood",
+    "category": "wood",
+    "density_kg_m3": 160,
+    "typical_fill_range": [
+      1.0,
+      1.0
+    ],
+    "youngs_modulus_gpa": 3.0,
+    "notes": "Very light structural wood, used in prototypes and UAVs.",
+    "processes": [
+      "cutting",
+      "laminating"
+    ],
+    "sources": [
+      "Wood handbook"
+    ]
+  },
+  {
+    "id": "foam_pu",
+    "name": "Polyurethane Foam",
+    "category": "foam",
+    "density_kg_m3": 50,
+    "typical_fill_range": [
+      1.0,
+      1.0
+    ],
+    "notes": "Core material for sandwich structures.",
+    "processes": [
+      "casting",
+      "cutting"
+    ],
+    "sources": [
+      "Manufacturer data"
+    ]
+  },
+  {
+    "id": "aluminum_5052",
+    "name": "Aluminum 5052",
+    "category": "metal",
+    "density_kg_m3": 2680,
+    "typical_fill_range": [
+      1.0,
+      1.0
+    ],
+    "notes": "Typical value. Check your supplier's datasheet.",
+    "processes": [],
+    "sources": [
+      "Typical handbook value"
+    ]
+  },
+  {
+    "id": "aluminum_2024",
+    "name": "Aluminum 2024",
+    "category": "metal",
+    "density_kg_m3": 2780,
+    "typical_fill_range": [
+      1.0,
+      1.0
+    ],
+    "notes": "Typical value. Check your supplier's datasheet.",
+    "processes": [],
+    "sources": [
+      "Typical handbook value"
+    ]
+  },
+  {
+    "id": "magnesium_az31b",
+    "name": "Magnesium AZ31B",
+    "category": "metal",
+    "density_kg_m3": 1770,
+    "typical_fill_range": [
+      1.0,
+      1.0
+    ],
+    "notes": "Typical value. Check your supplier's datasheet.",
+    "processes": [],
+    "sources": [
+      "Typical handbook value"
+    ]
+  },
+  {
+    "id": "stainless_316",
+    "name": "Stainless Steel 316",
+    "category": "metal",
+    "density_kg_m3": 8000,
+    "typical_fill_range": [
+      1.0,
+      1.0
+    ],
+    "notes": "Typical value. Check your supplier's datasheet.",
+    "processes": [],
+    "sources": [
+      "Typical handbook value"
+    ]
+  },
+  {
+    "id": "steel_4140",
+    "name": "Alloy Steel 4140",
+    "category": "metal",
+    "density_kg_m3": 7850,
+    "typical_fill_range": [
+      1.0,
+      1.0
+    ],
+    "notes": "Typical value. Check your supplier's datasheet.",
+    "processes": [],
+    "sources": [
+      "Typical handbook value"
+    ]
+  },
+  {
+    "id": "cast_iron",
+    "name": "Gray Cast Iron",
+    "category": "metal",
+    "density_kg_m3": 7150,
+    "typical_fill_range": [
+      1.0,
+      1.0
+    ],
+    "notes": "Typical value. Check your supplier's datasheet.",
+    "processes": [],
+    "sources": [
+      "Typical handbook value"
+    ]
+  },
+  {
+    "id": "brass_c360",
+    "name": "Brass C360",
+    "category": "metal",
+    "density_kg_m3": 8500,
+    "typical_fill_range": [
+      1.0,
+      1.0
+    ],
+    "notes": "Typical value. Check your supplier's datasheet.",
+    "processes": [],
+    "sources": [
+      "Typical handbook value"
+    ]
+  },
+  {
+    "id": "bronze_c932",
+    "name": "Bronze C932",
+    "category": "metal",
+    "density_kg_m3": 8930,
+    "typical_fill_range": [
+      1.0,
+      1.0
+    ],
+    "notes": "Typical value. Check your supplier's datasheet.",
+    "processes": [],
+    "sources": [
+      "Typical handbook value"
+    ]
+  },
+  {
+    "id": "copper_c110",
+    "name": "Copper C110",
+    "category": "metal",
+    "density_kg_m3": 8940,
+    "typical_fill_range": [
+      1.0,
+      1.0
+    ],
+    "notes": "Typical value. Check your supplier's datasheet.",
+    "processes": [],
+    "sources": [
+      "Typical handbook value"
+    ]
+  },
+  {
+    "id": "zinc_zamak3",
+    "name": "Zinc Alloy (Zamak 3)",
+    "category": "metal",
+    "density_kg_m3": 6600,
+    "typical_fill_range": [
+      1.0,
+      1.0
+    ],
+    "notes": "Typical value. Check your supplier's datasheet.",
+    "processes": [],
+    "sources": [
+      "Typical handbook value"
+    ]
+  },
+  {
+    "id": "asa",
+    "name": "ASA (3D printed)",
+    "category": "plastic",
+    "density_kg_m3": 1070,
+    "typical_fill_range": [
+      0.15,
+      1.0
+    ],
+    "notes": "Typical value. Check your supplier's datasheet.",
+    "processes": [
+      "fdm",
+      "3d_printing"
+    ],
+    "sources": [
+      "Typical handbook value"
+    ]
+  },
+  {
+    "id": "tpu",
+    "name": "TPU (3D printed)",
+    "category": "plastic",
+    "density_kg_m3": 1210,
+    "typical_fill_range": [
+      0.15,
+      1.0
+    ],
+    "notes": "Typical value. Check your supplier's datasheet.",
+    "processes": [
+      "fdm",
+      "3d_printing"
+    ],
+    "sources": [
+      "Typical handbook value"
+    ]
+  },
+  {
+    "id": "sla_resin",
+    "name": "SLA Resin (cured)",
+    "category": "plastic",
+    "density_kg_m3": 1180,
+    "typical_fill_range": [
+      1.0,
+      1.0
+    ],
+    "notes": "Typical value. Check your supplier's datasheet.",
+    "processes": [],
+    "sources": [
+      "Typical handbook value"
+    ]
+  },
+  {
+    "id": "peek",
+    "name": "PEEK",
+    "category": "plastic",
+    "density_kg_m3": 1300,
+    "typical_fill_range": [
+      1.0,
+      1.0
+    ],
+    "notes": "Typical value. Check your supplier's datasheet.",
+    "processes": [],
+    "sources": [
+      "Typical handbook value"
+    ]
+  },
+  {
+    "id": "ptfe",
+    "name": "PTFE (Teflon)",
+    "category": "plastic",
+    "density_kg_m3": 2170,
+    "typical_fill_range": [
+      1.0,
+      1.0
+    ],
+    "notes": "Typical value. Check your supplier's datasheet.",
+    "processes": [],
+    "sources": [
+      "Typical handbook value"
+    ]
+  },
+  {
+    "id": "hdpe",
+    "name": "HDPE",
+    "category": "plastic",
+    "density_kg_m3": 950,
+    "typical_fill_range": [
+      1.0,
+      1.0
+    ],
+    "notes": "Typical value. Check your supplier's datasheet.",
+    "processes": [],
+    "sources": [
+      "Typical handbook value"
+    ]
+  },
+  {
+    "id": "uhmw_pe",
+    "name": "UHMW Polyethylene",
+    "category": "plastic",
+    "density_kg_m3": 930,
+    "typical_fill_range": [
+      1.0,
+      1.0
+    ],
+    "notes": "Typical value. Check your supplier's datasheet.",
+    "processes": [],
+    "sources": [
+      "Typical handbook value"
+    ]
+  },
+  {
+    "id": "polypropylene",
+    "name": "Polypropylene",
+    "category": "plastic",
+    "density_kg_m3": 905,
+    "typical_fill_range": [
+      1.0,
+      1.0
+    ],
+    "notes": "Typical value. Check your supplier's datasheet.",
+    "processes": [],
+    "sources": [
+      "Typical handbook value"
+    ]
+  },
+  {
+    "id": "pvc",
+    "name": "PVC (rigid)",
+    "category": "plastic",
+    "density_kg_m3": 1380,
+    "typical_fill_range": [
+      1.0,
+      1.0
+    ],
+    "notes": "Typical value. Check your supplier's datasheet.",
+    "processes": [],
+    "sources": [
+      "Typical handbook value"
+    ]
+  },
+  {
+    "id": "acrylic",
+    "name": "Acrylic (PMMA)",
+    "category": "plastic",
+    "density_kg_m3": 1180,
+    "typical_fill_range": [
+      1.0,
+      1.0
+    ],
+    "notes": "Typical value. Check your supplier's datasheet.",
+    "processes": [],
+    "sources": [
+      "Typical handbook value"
+    ]
+  },
+  {
+    "id": "natural_rubber",
+    "name": "Natural Rubber",
+    "category": "other",
+    "density_kg_m3": 930,
+    "typical_fill_range": [
+      1.0,
+      1.0
+    ],
+    "notes": "Typical value. Check your supplier's datasheet.",
+    "processes": [],
+    "sources": [
+      "Typical handbook value"
+    ]
+  },
+  {
+    "id": "silicone",
+    "name": "Silicone Rubber",
+    "category": "other",
+    "density_kg_m3": 1150,
+    "typical_fill_range": [
+      1.0,
+      1.0
+    ],
+    "notes": "Typical value. Check your supplier's datasheet.",
+    "processes": [],
+    "sources": [
+      "Typical handbook value"
+    ]
+  },
+  {
+    "id": "fr4",
+    "name": "FR-4 (circuit board)",
+    "category": "composite",
+    "density_kg_m3": 1850,
+    "typical_fill_range": [
+      1.0,
+      1.0
+    ],
+    "notes": "Typical value. Check your supplier's datasheet.",
+    "processes": [],
+    "sources": [
+      "Typical handbook value"
+    ]
+  },
+  {
+    "id": "plywood_birch",
+    "name": "Birch Plywood",
+    "category": "wood",
+    "density_kg_m3": 680,
+    "typical_fill_range": [
+      1.0,
+      1.0
+    ],
+    "notes": "Typical value. Check your supplier's datasheet.",
+    "processes": [],
+    "sources": [
+      "Typical handbook value"
+    ]
+  },
+  {
+    "id": "mdf",
+    "name": "MDF",
+    "category": "wood",
+    "density_kg_m3": 750,
+    "typical_fill_range": [
+      1.0,
+      1.0
+    ],
+    "notes": "Typical value. Check your supplier's datasheet.",
+    "processes": [],
+    "sources": [
+      "Typical handbook value"
+    ]
+  },
+  {
+    "id": "oak",
+    "name": "Oak",
+    "category": "wood",
+    "density_kg_m3": 750,
+    "typical_fill_range": [
+      1.0,
+      1.0
+    ],
+    "notes": "Typical value. Check your supplier's datasheet.",
+    "processes": [],
+    "sources": [
+      "Typical handbook value"
+    ]
+  },
+  {
+    "id": "pine",
+    "name": "Pine",
+    "category": "wood",
+    "density_kg_m3": 500,
+    "typical_fill_range": [
+      1.0,
+      1.0
+    ],
+    "notes": "Typical value. Check your supplier's datasheet.",
+    "processes": [],
+    "sources": [
+      "Typical handbook value"
+    ]
+  },
+  {
+    "id": "glass",
+    "name": "Soda-Lime Glass",
+    "category": "other",
+    "density_kg_m3": 2500,
+    "typical_fill_range": [
+      1.0,
+      1.0
+    ],
+    "notes": "Typical value. Check your supplier's datasheet.",
+    "processes": [],
+    "sources": [
+      "Typical handbook value"
+    ]
+  },
+  {
+    "id": "alumina",
+    "name": "Alumina Ceramic",
+    "category": "other",
+    "density_kg_m3": 3900,
+    "typical_fill_range": [
+      1.0,
+      1.0
+    ],
+    "notes": "Typical value. Check your supplier's datasheet.",
+    "processes": [],
+    "sources": [
+      "Typical handbook value"
+    ]
+  }
+]
