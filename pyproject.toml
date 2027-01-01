@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "urdf-mass-inertia-manager"
-version = "1.0.0"
+version = "0.0.1"
 description = "URDF Mass and Inertia Manager with AI Material Research Agent"
 readme = "README.md"
 requires-python = ">=3.11"
