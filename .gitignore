@@ -6,4 +6,3 @@ __pycache__/
 *.egg-info/
 .pytest_cache/
 .env
-<path/to/large-file-or-folder>
