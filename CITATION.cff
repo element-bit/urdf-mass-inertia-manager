@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "URDF Mass and Inertia Manager"
+type: software
+authors:
+  - family-names: Otoo
+    given-names: Julius
+    orcid: "https://orcid.org/0009-0004-5937-336X"
+version: "0.1.0"
+date-released: "2027-01-01"
+license: MIT
+repository-code: "https://github.com/element-bit/urdf-mass-inertia-manager"
