@@ -2,6 +2,10 @@
 
 Inspect, correct and export the mass, center of mass and inertia of the links in a URDF robot.
 
+## Why I built this
+
+I needed to change the mass and material of parts in my spherical robot, Raven, but the URDF export I was using didn't let me. I built this tool to inspect and correct those values directly in the URDF.
+
 ![The app showing the example arm](docs/screenshot.png)
 
 ## Demo
