@@ -6,7 +6,7 @@ Inspect, correct and export the mass, center of mass and inertia of the links in
 
 ## Demo
 
-[Download the demo videos](video.zip)
+[Watch the demo](urdf_manager_demo.mp4)
 
 ## Features
 
