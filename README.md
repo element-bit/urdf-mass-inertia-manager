@@ -16,7 +16,7 @@ I needed to change the mass and material of parts in my spherical robot, Raven, 
 
 - Browse to a robot folder; URDF and mesh files are found automatically
 - 3D view of the whole robot and of the link being edited
-- Set the selected link's mass, material or density without changing other links
+- Enter a link's measured mass, or choose its material or density, without changing other links
 - Apply one of the built-in materials to several chosen links
 - Undo and redo
 - Checks for missing, zero or physically impossible values and broken joints
@@ -44,8 +44,12 @@ To try it without a robot, click **Load example**.
 
 Recalculating assumes each link is a solid of uniform density. For hollow parts, or assemblies with
 motors and electronics, this can be very wrong. Keep CAD values where they are reliable, and weigh
-real parts when you can. Setting a mass also recalculates center of mass and inertia from the shape.
+real parts when you can. Setting a mass also recalculates center of mass and inertia from the shape,
+replacing the existing values. A measured mass does not tell the tool how the weight is spread.
 Meshes that are not closed solids are estimated from their outer hull, with a warning.
+
+These are geometry-based estimates, not system identification: the tool does not fit values to
+recorded motion from a physical robot.
 
 Keep a copy of your original files.
 
